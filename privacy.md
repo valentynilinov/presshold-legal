@@ -2,7 +2,7 @@
 
 Effective date: December 17, 2026
 
-Last revised: December 21, 2026
+Last updated: December 22, 2026
 
 Developer: Valentyn Ilinov (Ilinov Labs)
 
@@ -35,9 +35,8 @@ your Jira site.
 ## How the data is used
 
 The data is used only to evaluate publication timing and to display the
-result. PressHold does not change Jira, does not approve publication, does
-not train or fine-tune models, and does not use the data for advertising or
-profiling.
+result. PressHold does not change Jira, does not approve publication, and does not
+use the data for advertising or profiling.
 
 ## The optional Rovo agent
 
@@ -48,18 +47,26 @@ overall result (HOLD, REVIEW or CLEAR), UTC times, the delay in minutes and,
 for each linked item, its key, result and release time. It does not return
 the free-form text of summaries or descriptions.
 
-Rovo, including the processing of questions and answers and any
-conversation history, is provided by Atlassian under Atlassian's terms,
-policies and your organization's settings. PressHold does not control how
-Rovo stores or processes conversations, and this policy makes no statement
-about that. Embargo times can be sensitive, so site administrators should
-review Rovo access settings before enabling the agent. Atlassian states that
-organization administrators can deactivate Atlassian's AI features, in which
-case Rovo Chat and Agents become unavailable.
+Rovo, including the processing of questions and answers and the storage of
+conversations, is provided by Atlassian under the Atlassian Customer
+Agreement, Atlassian's policies and your organization's settings. PressHold
+does not control how Rovo stores or processes conversations. For how Rovo
+Chat conversations are stored and managed, and for how Atlassian handles
+customer data in Rovo, including any use for AI models, see Atlassian's own
+documentation rather than this policy. Retention periods and processing
+terms are set by Atlassian and may change.
+
+Embargo times can be sensitive, so site administrators should review Rovo
+access settings before enabling the agent.
 
 Official Atlassian information:
 
-- Rovo overview and FAQ: https://www.atlassian.com/software/rovo
+- Rovo Chat conversations:
+  https://support.atlassian.com/rovo/docs/accessing-chat/
+- How Rovo customer data is handled:
+  https://support.atlassian.com/rovo/kb/How-Rovo-customer-data-is-handled/
+- Atlassian Customer Agreement:
+  https://www.atlassian.com/legal/atlassian-customer-agreement
 - Atlassian Privacy Policy: https://www.atlassian.com/legal/privacy-policy
 
 ## Data storage and retention
@@ -70,10 +77,10 @@ profiles. Selections made in the panel, such as a simulated time, exist only
 in your browser window and are lost when you refresh or close it.
 
 Information may still be held by Atlassian, for example in Jira, in Forge
-platform logs or in Rovo conversation history. Atlassian's documentation
-states that the Forge platform follows Atlassian's standard data retention
-and disposal policy. How long Atlassian keeps any particular data is
-governed by Atlassian's policies, not by PressHold.
+platform logs or in Rovo conversation history. Atlassian manages and
+retains that data under its own agreements and policies, and PressHold
+cannot delete it. Atlassian's Forge documentation describes the platform's
+data handling.
 
 - Forge privacy and security FAQ:
   https://developer.atlassian.com/platform/forge/faq-privacy-security/

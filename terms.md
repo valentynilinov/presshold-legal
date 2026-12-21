@@ -2,7 +2,7 @@
 
 Effective date: December 17, 2026
 
-Last revised: December 21, 2026
+Last updated: December 22, 2026
 
 Developer: Valentyn Ilinov (Ilinov Labs)
 
@@ -16,8 +16,9 @@ a work item panel and an optional agent, PressHold Editor, in Atlassian Rovo.
 ## Use of the application
 
 You may install and use PressHold for evaluation and internal productivity
-purposes, subject to these terms and to Atlassian's terms for Jira, Forge and
-Rovo.
+purposes, subject to these terms and to Atlassian's terms for Jira, Forge and Rovo,
+including the Atlassian Customer Agreement:
+https://www.atlassian.com/legal/atlassian-customer-agreement
 
 ## Editorial responsibility
 
@@ -33,10 +34,13 @@ publish. Hidden, remote and indirectly linked items are not checked.
 
 ## Rovo agent answers
 
-Answers from PressHold Editor are produced through Atlassian Rovo and may be
-incomplete or wrong, for example if a message is misunderstood. Check
-important results in the Jira panel and in the work items themselves. The
-agent is read-only and cannot approve or publish anything.
+Answers from PressHold Editor are produced through Atlassian Rovo, whose
+handling of conversations is described in Atlassian's documentation
+(https://support.atlassian.com/rovo/kb/How-Rovo-customer-data-is-handled/).
+They may be incomplete or wrong, for example if a message is
+misunderstood. Check important results in the Jira panel and in the work
+items themselves. The agent is read-only and cannot approve or publish
+anything.
 
 ## Availability
 
@@ -47,7 +51,9 @@ depends on the availability of Atlassian Rovo on your site.
 ## Termination
 
 You may stop using PressHold at any time by discontinuing use. A Jira site
-administrator may uninstall PressHold from the site at any time.
+administrator may uninstall PressHold from the site at any time. Data held
+by Atlassian, such as Jira content or Rovo conversations, is managed by
+Atlassian under its own agreements and policies.
 
 ## Privacy
 
